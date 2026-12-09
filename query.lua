@@ -19,7 +19,7 @@ end
 ---@return RiftDisplay[]|nil
 ---@return string|nil
 function M.query.displays()
-	return M.request('{"get_displays":{}}')
+	return M.request('"get_displays"')
 end
 
 ---@param window_id string e.g. `WindowId { pid: 123, idx: 456 }`
